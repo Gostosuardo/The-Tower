@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"trail",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"trail",
+  "parent":{
+    "name":"scripts",
+    "path":"folders/scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

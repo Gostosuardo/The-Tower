@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"emit_particles",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"emit_particles",
+  "parent":{
+    "name":"scripts",
+    "path":"folders/scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

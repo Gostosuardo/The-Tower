@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"ground_check",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"ground_check",
+  "parent":{
+    "name":"scripts",
+    "path":"folders/scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

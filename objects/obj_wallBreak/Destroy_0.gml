@@ -1,0 +1,1 @@
+emit_particles(x + 16, y + 16, 100, prt_wallBreak)
